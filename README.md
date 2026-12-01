@@ -1,3 +1,10 @@
+> [!CAUTION]
+> # DEPRECATED - Updates are now in [Neconyan](https://github.com/platberlitz/Neconyan)
+>
+> ### Quick Image Gen is built into [Neconyan](https://github.com/platberlitz/Neconyan) now, and all future updates happen there.
+>
+> ### Since I no longer use vanilla SillyTavern, this standalone extension will no longer be maintained. Feel free to fork it if you want to keep it going for SillyTavern users.
+
 # Quick Image Gen
 
 Image generation in SillyTavern. 18 backends plus configurable custom APIs, 44 style presets, three LLM prompt modes, a two-step chat-scene prompt pipeline, contextual filters, batch generation, and auto-insert.
